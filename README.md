@@ -14,7 +14,9 @@
 
 ---
 
-## ⭐ Projeto principal: GAMA | AI Workspace
+## ⭐ Projetos principais
+
+### 🤖 GAMA | AI Workspace
 
 > **Um assistente inteligente. Múltiplos modelos. Um ambiente integrado de trabalho e criação.**
 
@@ -26,26 +28,37 @@ Aplicação autoral de inteligência artificial, desenvolvida de ponta a ponta c
   <img src="https://github.com/othongustavo99/gama-view/raw/main/assets/screenshots/image6.jpeg" width="30%" alt="Oficina multimodal"/>
 </p>
 
-<p align="center">
-  <img src="https://github.com/othongustavo99/gama-view/raw/main/assets/gifs/demo.gif" width="45%" alt="Demonstração da Gama"/>
-</p>
-
-**Destaques**
-
 - 💬 Chat com respostas em **streaming**, histórico, edição de mensagens e cancelamento
 - 🧠 Integração com LLMs via **OpenRouter e Ollama**, com contexto e **memória estruturada**
 - 🛠️ **Oficina de programação**: ingestão de código, ZIP e GitHub, análise e geração de entregáveis
 - 📄 Leitura de PDF/DOCX, OCR e geração de arquivos
 - 🎨 Criação e edição de **imagens e vídeos** com acompanhamento de tarefas
-- 🎙️ Voz e acessibilidade: ditado, leitura de respostas e movimento reduzido
 - 🔐 Autenticação Google, controle de acesso, cotas e backup criptografado
-- 🚀 Infraestrutura com **Docker Compose, Railway e GitHub Actions**
+- 🚀 **Docker Compose, Railway e GitHub Actions**
 
 **Stack:** `Flutter` `Dart` `Provider` `Python` `FastAPI` `Pydantic` `Hive` `SQLite` `Docker` `Railway` `OpenRouter` `Ollama`
 
-📂 [Ver o projeto completo](https://github.com/othongustavo99/gama-view)
+📂 [**Ver o projeto completo →**](https://github.com/othongustavo99/gama-view)
 
-> Em evolução contínua. O repositório de desenvolvimento é privado; o `gama-view` apresenta o produto e sua engenharia.
+<br>
+
+### 💬 40Hz Connect | Automação de atendimento via WhatsApp
+
+Plataforma de **automação de atendimento no WhatsApp** para negócios locais, com integração ao **WAHA**, fila de mensagens, controle do estado da conversa e **transferência para atendimento humano**.
+
+- 🔗 Webhook com **assinatura HMAC**, para validar a origem das requisições
+- 📲 Pareamento por QR Code, com controle de pausa e verificação de identidade
+- 🗂️ **Fila e persistência** do estado da conversa, com expiração e retomada após reinício do worker
+- 🙋 Fluxo de escolhas do cliente e **handoff para atendimento humano**
+- 🔒 Serviços em **rede privada**, com recursos de automação ativados por configuração
+- 🧪 Suíte de **testes automatizados** (62 aprovados na validação local) cobrindo rotas, fila, falhas de envio e de banco
+- 🚀 Implantação em **Railway com Docker**
+
+**Stack:** `Node.js` `PostgreSQL` `WAHA` `Docker` `Railway` `HMAC`
+
+📂 [**Ver o projeto completo →**](https://github.com/othongustavo99/wpp-auto-view)
+
+> Em evolução: o projeto está em fase de piloto, com validação em produção em andamento.
 
 ---
 
@@ -73,7 +86,7 @@ Apaixonado por criar aplicativos mobile intuitivos, bem estruturados e com boa e
 | **Mobile / Desktop** | Flutter, Dart, BLoC, Provider, Material Design 3 |
 | **Arquitetura** | Clean Architecture, Repository Pattern |
 | **Backend** | Python, FastAPI, Node.js, Express, APIs REST |
-| **IA** | OpenRouter, Ollama, integração de LLMs, sistemas multimodais |
+| **IA & Automação** | OpenRouter, Ollama, LLMs, WhatsApp (WAHA) |
 | **Banco de dados** | MySQL, PostgreSQL, SQLite, Hive |
 | **Infra & DevOps** | Docker, Railway, GitHub Actions, Cloudflare Pages |
 
@@ -85,8 +98,7 @@ Apaixonado por criar aplicativos mobile intuitivos, bem estruturados e com boa e
 | --- | --- | --- |
 | 🎬 [**HZ Filmes**](https://github.com/othongustavo99/Hz-Filmes) | Catálogo de filmes com recomendações personalizadas, trailers e "onde assistir" | `Flutter` `BLoC` `Node.js` `MySQL` `TMDB` |
 | 🌤️ [**HzClima**](https://github.com/othongustavo99/weather-app) | App de clima em tempo real com busca de cidades e widget na tela inicial | `Flutter` `Open-Meteo` `Kotlin` |
-| 💬 [**40Hz Connect**](https://github.com/othongustavo99/wpp-auto) | Backend de automação de atendimento via WhatsApp, com fila e atendimento humano | `Node.js` `PostgreSQL` |
-| 🌐 [**Frequência 40**](https://github.com/othongustavo99/frequencia40-site) | Site institucional com deploy via Cloudflare Pages | `Web` `Cloudflare` |
+| 🌐 [**Frequência 40**](https://github.com/othongustavo99/frequencia40-site) | Site institucional responsivo, com 12 serviços para o comércio local e formulário de orçamento via WhatsApp | `Astro` `TypeScript` `Cloudflare` |
 | 🛒 [**Store App**](https://github.com/othongustavo99/store-app) | Aplicativo de loja em Flutter | `Flutter` `Dart` |
 
 ---
