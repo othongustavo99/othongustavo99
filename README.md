@@ -50,7 +50,6 @@ Plataforma de **automação de atendimento no WhatsApp**, integrada ao **WAHA**,
   <img src="https://github.com/othongustavo99/wpp-auto-view/raw/main/assets/screenshots/wpp_auto1.jpeg" width="30%" alt="Painel do 40Hz Connect"/>
   <img src="https://github.com/othongustavo99/wpp-auto-view/raw/main/assets/screenshots/wpp_auto2.jpeg" width="30%" alt="Fluxo de atendimento"/>
   <img src="https://github.com/othongustavo99/wpp-auto-view/raw/main/assets/screenshots/wpp_auto3.jpeg" width="30%" alt="Atendimento humano"/>
-  <img src="https://github.com/othongustavo99/wpp-auto-view/raw/main/assets/screenshots/wpp_auto4.jpeg" width="30%" alt="Diagnóstico"/>
 </p>
 
 - 🔗 Webhook com **assinatura HMAC**, para validar a origem das requisições
