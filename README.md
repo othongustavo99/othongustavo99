@@ -44,10 +44,17 @@ Aplicação autoral de inteligência artificial, desenvolvida de ponta a ponta c
 
 ### 💬 40Hz Connect | Automação de atendimento via WhatsApp
 
-Plataforma de **automação de atendimento no WhatsApp** para negócios locais, com integração ao **WAHA**, fila de mensagens, controle do estado da conversa e **transferência para atendimento humano**.
+Plataforma de **automação de atendimento no WhatsApp**, integrada ao **WAHA**, com fila de mensagens, controle do estado da conversa e **transferência para atendimento humano**.
+
+<p align="center">
+  <img src="https://github.com/othongustavo99/wpp-auto-view/raw/main/assets/screenshots/wpp_auto1.jpeg" width="30%" alt="Painel do 40Hz Connect"/>
+  <img src="https://github.com/othongustavo99/wpp-auto-view/raw/main/assets/screenshots/wpp_auto2.jpeg" width="30%" alt="Fluxo de atendimento"/>
+  <img src="https://github.com/othongustavo99/wpp-auto-view/raw/main/assets/screenshots/wpp_auto3.jpeg" width="30%" alt="Atendimento humano"/>
+  <img src="https://github.com/othongustavo99/wpp-auto-view/raw/main/assets/screenshots/wpp_auto4.jpeg" width="30%" alt="Diagnóstico"/>
+</p>
 
 - 🔗 Webhook com **assinatura HMAC**, para validar a origem das requisições
-- 📲 Pareamento por QR Code, com controle de pausa e verificação de identidade
+- 📲 Sessão piloto controlada por API autenticada: criar/iniciar, status, QR Code e pausar
 - 🗂️ **Fila e persistência** do estado da conversa, com expiração e retomada após reinício do worker
 - 🙋 Fluxo de escolhas do cliente e **handoff para atendimento humano**
 - 🔒 Serviços em **rede privada**, com recursos de automação ativados por configuração
@@ -59,8 +66,6 @@ Plataforma de **automação de atendimento no WhatsApp** para negócios locais, 
 📂 [**Ver o projeto completo →**](https://github.com/othongustavo99/wpp-auto-view)
 
 > Em evolução: o projeto está em fase de piloto, com validação em produção em andamento.
-
----
 
 ## 👨‍💻 Sobre mim
 
