@@ -1,147 +1,255 @@
 <div align="center">
 
-# Olá, eu sou o Othon Gustavo 👋
+# Othon Gustavo
 
-**Desenvolvedor Flutter & Full Stack**  
-Mobile · APIs REST · Backend · Inteligência Artificial
+### Software Developer | Full Stack
 
-<br>
+**Mobile & Desktop · Backend & APIs · Artificial Intelligence · Automation**
 
-<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter"/>
-<img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart"/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+Desenvolvendo soluções digitais completas, da arquitetura à experiência do usuário.
+
+[![Portfolio](https://img.shields.io/badge/Portfólio-Frequência40-0F172A?style=flat-square&logo=googlechrome&logoColor=white)](https://frequencia40.com.br)
+[![GitHub](https://img.shields.io/badge/GitHub-othongustavo99-0F172A?style=flat-square&logo=github&logoColor=white)](https://github.com/othongustavo99)
+![Location](https://img.shields.io/badge/Brasil-São%20Paulo-0F172A?style=flat-square&logo=googlemaps&logoColor=white)
+![Status](https://img.shields.io/badge/Open%20to%20Work-22C55E?style=flat-square)
 
 </div>
 
 ---
 
-## ⭐ Projetos Principais
+## Sobre mim
 
-### 🤖 GAMA | AI Workspace
+Sou desenvolvedor de software com foco na construção de aplicações completas, integrando interfaces multiplataforma, arquitetura de software, serviços backend, bancos de dados, inteligência artificial e automação de processos.
 
-> **Um assistente inteligente. Múltiplos modelos. Um ambiente integrado de trabalho e criação.**
+Minha experiência envolve diferentes etapas do desenvolvimento, desde a concepção e implementação de funcionalidades até testes, integração de serviços, implantação e manutenção de aplicações.
 
-Aplicação autoral de inteligência artificial desenvolvida de ponta a ponta com **Flutter** e **FastAPI**. Vai além de um simples chat: reúne conversação, pesquisa, análise de documentos e código, geração de entregáveis e criação de mídia em uma única experiência.
+Busco desenvolver soluções que combinem qualidade técnica, segurança, organização de código e uma experiência de usuário consistente, utilizando as tecnologias mais adequadas para cada projeto.
+
+Atualmente, estou aberto a oportunidades profissionais em desenvolvimento de software, com interesse em atuar em equipes que valorizem boas práticas de engenharia, aprendizado contínuo e inovação.
+
+### Áreas de atuação
+
+| Desenvolvimento | Engenharia de software |
+| :--- | :--- |
+| Aplicações mobile e desktop | Arquitetura e organização de código |
+| Desenvolvimento backend e APIs REST | Integração entre sistemas e serviços |
+| Inteligência artificial aplicada | Segurança e autenticação |
+| Automação de processos | Testes automatizados |
+| Bancos de dados e persistência | Containerização e deployment |
+
+---
+
+## Projetos em destaque
+
+> Projetos autorais que representam minha experiência prática em desenvolvimento de software, integração de tecnologias e construção de produtos digitais.
+
+<br>
+
+### 01 — GAMA
+
+**AI Workspace · Plataforma multimodal de inteligência artificial**
+
+![Artificial Intelligence](https://img.shields.io/badge/Artificial%20Intelligence-0F172A?style=flat-square)
+![Cross Platform](https://img.shields.io/badge/Cross--Platform-2563EB?style=flat-square)
+![Full Stack](https://img.shields.io/badge/Full%20Stack-334155?style=flat-square)
+
+A GAMA é uma plataforma autoral de inteligência artificial desenvolvida de ponta a ponta com Flutter e FastAPI.
+
+Mais do que um assistente conversacional, a aplicação reúne diferentes modelos de inteligência artificial, ferramentas de produtividade, análise de documentos, desenvolvimento de software e criação multimodal em um ambiente integrado.
 
 <div align="center">
-  <img src="https://github.com/othongustavo99/gama-view/raw/main/assets/screenshots/image7.jpeg" width="30%" alt="Tela inicial da Gama"/>
-  <img src="https://github.com/othongustavo99/gama-view/raw/main/assets/screenshots/image1.jpeg" width="30%" alt="Tema Cyberpunk"/>
-  <img src="https://github.com/othongustavo99/gama-view/raw/main/assets/screenshots/image6.jpeg" width="30%" alt="Oficina multimodal"/>
+
+<img src="https://github.com/othongustavo99/gama-view/raw/main/assets/screenshots/image7.jpeg" width="31%" alt="GAMA - Interface principal" />
+<img src="https://github.com/othongustavo99/gama-view/raw/main/assets/screenshots/image1.jpeg" width="31%" alt="GAMA - Interface personalizada" />
+<img src="https://github.com/othongustavo99/gama-view/raw/main/assets/screenshots/image6.jpeg" width="31%" alt="GAMA - Ambiente multimodal" />
+
+</div>
+
+#### Principais funcionalidades
+
+- Integração com múltiplos modelos de linguagem por meio do OpenRouter e Ollama.
+- Conversação com respostas em streaming, gerenciamento de histórico e cancelamento de requisições.
+- Gerenciamento de contexto e memória estruturada.
+- Ambiente de programação com análise de código, arquivos ZIP e repositórios GitHub.
+- Processamento de documentos PDF e DOCX, OCR e geração de arquivos.
+- Criação e edição de imagens e vídeos com acompanhamento de tarefas.
+- Autenticação Google, controle de acesso, gerenciamento de cotas e backups criptografados.
+- Infraestrutura containerizada e integração com serviços de deployment.
+
+#### Tecnologias utilizadas
+
+<p>
+  <img src="https://skillicons.dev/icons?i=flutter,dart,python,fastapi,sqlite,docker,githubactions&theme=dark" alt="GAMA Technologies" />
+</p>
+
+`Provider` · `Pydantic` · `Hive` · `OpenRouter` · `Ollama` · `Railway` · `Docker Compose`
+
+[![Explorar projeto](https://img.shields.io/badge/Explorar%20projeto%20e%20demonstrações-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/othongustavo99/gama-view)
+
+<br>
+
+---
+
+<br>
+
+### 02 — 40Hz Connect
+
+**Business Automation · Plataforma de automação de atendimento**
+
+![Backend Engineering](https://img.shields.io/badge/Backend%20Engineering-0F172A?style=flat-square)
+![Automation](https://img.shields.io/badge/Automation-2563EB?style=flat-square)
+![Business Solution](https://img.shields.io/badge/Business%20Solution-334155?style=flat-square)
+
+O 40Hz Connect é uma plataforma de automação de atendimento via WhatsApp, projetada para centralizar e automatizar fluxos de comunicação empresarial.
+
+A solução integra processamento de mensagens, gerenciamento de sessões, persistência de conversas e transferência para atendimento humano, com foco em confiabilidade operacional e segurança.
+
+<div align="center">
+
+<img src="https://github.com/othongustavo99/wpp-auto-view/raw/main/assets/screenshots/wpp_auto1.jpeg" width="31%" alt="40Hz Connect - Dashboard" />
+<img src="https://github.com/othongustavo99/wpp-auto-view/raw/main/assets/screenshots/wpp_auto2.jpeg" width="31%" alt="40Hz Connect - Fluxos de atendimento" />
+<img src="https://github.com/othongustavo99/wpp-auto-view/raw/main/assets/screenshots/wpp_auto3.jpeg" width="31%" alt="40Hz Connect - Gerenciamento de atendimento" />
+
+</div>
+
+#### Principais funcionalidades
+
+- Integração com WhatsApp por meio da API WAHA.
+- Gerenciamento de sessões, autenticação e conexão via QR Code.
+- Validação de webhooks por assinatura HMAC.
+- Processamento assíncrono e gerenciamento de filas de mensagens.
+- Persistência do estado das conversas e recuperação após reinicialização do worker.
+- Fluxos automatizados de atendimento e transferência para operadores humanos.
+- Controle de funcionalidades por configurações de ambiente.
+- Comunicação entre serviços por rede privada.
+- Testes automatizados de rotas, filas, persistência e tratamento de falhas.
+- Deployment containerizado em infraestrutura Railway.
+
+#### Tecnologias utilizadas
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,postgres,docker,git,github&theme=dark" alt="40Hz Connect Technologies" />
+</p>
+
+`WAHA` · `REST APIs` · `Webhooks` · `HMAC` · `Railway` · `Message Queues`
+
+![Tests](https://img.shields.io/badge/Validação%20local-62%20testes%20aprovados-16A34A?style=flat-square)
+![Status](https://img.shields.io/badge/Status-Validação%20em%20produção-2563EB?style=flat-square)
+
+<br>
+
+[![Explorar projeto](https://img.shields.io/badge/Explorar%20projeto%20e%20demonstrações-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/othongustavo99/wpp-auto-view)
+
+---
+
+## Stack tecnológica
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,python,fastapi,js,ts,nodejs,express,astro&perline=10&theme=dark" alt="Linguagens e frameworks" />
+
+<br>
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,docker,git,github,githubactions,cloudflare,vscode,androidstudio&perline=10&theme=dark" alt="Banco de dados e ferramentas" />
+
 </div>
 
 <br>
 
-**Principais funcionalidades**
-- 💬 Chat com respostas em **streaming**, histórico, edição de mensagens e cancelamento
-- 🧠 Integração com LLMs via **OpenRouter** e **Ollama**, com contexto e memória estruturada
-- 🛠️ Oficina de programação: ingestão de código, ZIP e GitHub, análise e geração de entregáveis
-- 📄 Leitura de PDF/DOCX, OCR e geração de arquivos
-- 🎨 Criação e edição de imagens e vídeos com acompanhamento de tarefas
-- 🔐 Autenticação Google, controle de acesso, cotas e backup criptografado
-- 🚀 Deploy com Docker Compose, Railway e GitHub Actions
+| Categoria | Tecnologias e competências |
+| :--- | :--- |
+| **Linguagens** | Dart, Python, JavaScript, TypeScript, Kotlin, SQL |
+| **Mobile & Desktop** | Flutter, Material Design 3, BLoC, Provider |
+| **Frontend & Web** | Astro, HTML, CSS, TypeScript |
+| **Backend & APIs** | FastAPI, Node.js, Express, REST APIs, Webhooks |
+| **Artificial Intelligence** | LLMs, OpenRouter, Ollama, integração multimodal |
+| **Databases** | PostgreSQL, MySQL, SQLite, Hive |
+| **Architecture** | Clean Architecture, Repository Pattern, separação de responsabilidades |
+| **Security** | Autenticação, controle de acesso, HMAC, criptografia |
+| **Infrastructure & DevOps** | Docker, Docker Compose, Railway, GitHub Actions, Cloudflare Pages |
+| **Quality Assurance** | Testes automatizados, debugging, tratamento de erros |
+| **Version Control** | Git, GitHub |
 
-**Stack**  
-`Flutter` `Dart` `Provider` `Python` `FastAPI` `Pydantic` `Hive` `SQLite` `Docker` `Railway` `OpenRouter` `Ollama`
+---
 
-📂 [**Ver o projeto completo →**](https://github.com/othongustavo99/gama-view)
+## Outros projetos
 
-<br>
+Projetos complementares que demonstram minha experiência em diferentes contextos de desenvolvimento.
 
-### 💬 40Hz Connect | Automação de Atendimento via WhatsApp
-
-Plataforma de **automação de atendimento no WhatsApp** integrada ao **WAHA**, com fila de mensagens, controle de estado da conversa e transferência para atendimento humano.
+| Projeto | Descrição | Tecnologias |
+| :--- | :--- | :--- |
+| [**HZ Filmes**](https://github.com/othongustavo99/Hz-Filmes) | Plataforma de catálogo de filmes, recomendações personalizadas, trailers e disponibilidade em serviços de streaming. | Flutter, BLoC, Node.js, MySQL, TMDB |
+| [**HzClima**](https://github.com/othongustavo99/weather-app) | Aplicação de previsão meteorológica em tempo real, busca de cidades e integração com widget nativo. | Flutter, Kotlin, Open-Meteo |
+| [**Frequência40**](https://github.com/othongustavo99/frequencia40-site) | Website institucional responsivo para apresentação de serviços e soluções tecnológicas. | Astro, TypeScript, Cloudflare |
+| [**Store App**](https://github.com/othongustavo99/store-app) | Aplicação mobile voltada ao segmento de comércio eletrônico. | Flutter, Dart |
 
 <div align="center">
-  <img src="https://github.com/othongustavo99/wpp-auto-view/raw/main/assets/screenshots/wpp_auto1.jpeg" width="30%" alt="Painel do 40Hz Connect"/>
-  <img src="https://github.com/othongustavo99/wpp-auto-view/raw/main/assets/screenshots/wpp_auto2.jpeg" width="30%" alt="Fluxo de atendimento"/>
-  <img src="https://github.com/othongustavo99/wpp-auto-view/raw/main/assets/screenshots/wpp_auto3.jpeg" width="30%" alt="Atendimento humano"/>
-</div>
 
-<br>
+[![Repositories](https://img.shields.io/badge/Explorar%20todos%20os%20repositórios-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/othongustavo99?tab=repositories)
 
-**Principais funcionalidades**
-- 🔗 Webhook com assinatura **HMAC** para validação de origem
-- 📲 Sessão piloto controlada por API autenticada (criar/iniciar, status, QR Code e pausar)
-- 🗂️ Fila e persistência do estado da conversa, com expiração e retomada após reinício
-- 🙋 Fluxo de escolhas do cliente + handoff para atendimento humano
-- 🔒 Serviços em rede privada com recursos ativados por configuração
-- 🧪 Suíte de testes automatizados (62 aprovados) cobrindo rotas, fila e falhas
-- 🚀 Implantação em Railway com Docker
-
-**Stack**  
-`Node.js` `PostgreSQL` `WAHA` `Docker` `Railway` `HMAC`
-
-📂 [**Ver o projeto completo →**](https://github.com/othongustavo99/wpp-auto-view)
-
-> *Em evolução: projeto em fase de piloto, com validação em produção em andamento.*
-
----
-
-## 👨‍💻 Sobre mim
-
-Apaixonado por criar aplicativos mobile intuitivos, bem estruturados e com excelente experiência de usuário. Utilizo arquitetura sólida, APIs, bancos de dados e inteligência artificial para construir soluções completas de ponta a ponta.
-
-- 📱 Desenvolvimento mobile com **Flutter** e **Dart**
-- 🏗️ Clean Architecture, BLoC, Repository Pattern e separação de responsabilidades
-- 🌐 APIs REST com Dio, JSON, paginação e tratamento de erros
-- 🔙 Backend com **FastAPI (Python)** e **Node.js/Express**
-- 🗄️ Bancos relacionais, SQL, persistência local e remota
-- 📚 Em constante evolução em arquitetura de software, backend e IA aplicada
-
----
-
-## 🛠️ Tecnologias
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=flutter,dart,python,fastapi,kotlin,nodejs,express,mysql,postgres,docker,git,github,androidstudio&perline=13" alt="Tecnologias"/>
-</div>
-
-<br>
-
-| Área                  | Tecnologias                                              |
-|-----------------------|----------------------------------------------------------|
-| **Mobile / Desktop**  | Flutter, Dart, BLoC, Provider, Material Design 3         |
-| **Arquitetura**       | Clean Architecture, Repository Pattern                   |
-| **Backend**           | Python, FastAPI, Node.js, Express, APIs REST             |
-| **IA & Automação**    | OpenRouter, Ollama, LLMs, WhatsApp (WAHA)                |
-| **Banco de dados**    | MySQL, PostgreSQL, SQLite, Hive                          |
-| **Infra & DevOps**    | Docker, Railway, GitHub Actions, Cloudflare Pages        |
-
----
-
-## 📌 Outros Projetos
-
-| Projeto | Descrição | Stack |
-|---------|-----------|-------|
-| 🎬 [**HZ Filmes**](https://github.com/othongustavo99/Hz-Filmes) | Catálogo de filmes com recomendações personalizadas, trailers e "onde assistir" | `Flutter` `BLoC` `Node.js` `MySQL` `TMDB` |
-| 🌤️ [**HzClima**](https://github.com/othongustavo99/weather-app) | App de clima em tempo real com busca de cidades e widget na tela inicial | `Flutter` `Open-Meteo` `Kotlin` |
-| 🌐 [**Frequência 40**](https://github.com/othongustavo99/frequencia40-site) | Site institucional responsivo com 12 serviços e formulário de orçamento via WhatsApp | `Astro` `TypeScript` `Cloudflare` |
-| 🛒 [**Store App**](https://github.com/othongustavo99/store-app) | Aplicativo de loja em Flutter | `Flutter` `Dart` |
-
----
-
-## 📊 Estatísticas
-
-<div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=othongustavo99&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=othongustavo99&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais usadas"/>
 </div>
 
 ---
 
-## 📫 Contato
+## Princípios de desenvolvimento
+
+- **Qualidade de código:** legibilidade, organização e facilidade de manutenção.
+- **Arquitetura:** separação de responsabilidades e estruturas preparadas para evolução.
+- **Segurança:** proteção de dados, autenticação e controle de acesso.
+- **Confiabilidade:** testes, tratamento de falhas e consistência operacional.
+- **Experiência do usuário:** interfaces intuitivas, funcionais e acessíveis.
+- **Evolução contínua:** aprendizado, documentação e aprimoramento técnico.
+
+---
+
+## GitHub Analytics
 
 <div align="center">
 
-[![Frequência40](https://img.shields.io/badge/Frequ%C3%AAncia40-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://frequencia40.com.br)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/SEU-LINKEDIN)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:SEU-EMAIL@exemplo.com)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=othongustavo99&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF&include_all_commits=true">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=othongustavo99&show_icons=true&hide_border=true&theme=default&include_all_commits=true" alt="GitHub Stats">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=othongustavo99&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&langs_count=8">
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=othongustavo99&layout=compact&hide_border=true&theme=default&langs_count=8" alt="Top Languages">
+</picture>
+
+</div>
+
+---
+
+## Vamos nos conectar?
+
+<div align="center">
+
+Estou aberto a oportunidades em desenvolvimento de software, colaboração em projetos e novos desafios tecnológicos.
 
 <br>
 
-*Programando o futuro, uma feature de cada vez.* 🚀
+<a href="https://frequencia40.com.br">
+  <img src="https://img.shields.io/badge/Website%20%26%20Portfólio-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
+</a>
+<a href="https://github.com/othongustavo99">
+  <img src="https://img.shields.io/badge/GitHub-24292E?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
+
+<!--
+Adicione os links reais do LinkedIn e e-mail:
+
+<a href="https://www.linkedin.com/in/SEU-LINKEDIN">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="mailto:SEU-EMAIL">
+  <img src="https://img.shields.io/badge/E--mail-334155?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
+-->
+
+<br><br>
+
+**Othon Gustavo · Software Developer**
+
+<sub>Building software. Solving problems. Creating possibilities.</sub>
 
 </div>
