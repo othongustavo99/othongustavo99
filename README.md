@@ -1,15 +1,51 @@
 <h1 align="center">Olá, eu sou o Othon Gustavo 👋</h1>
 
 <p align="center">
-  <b>Desenvolvedor Flutter</b> · Mobile · APIs REST · Backend · IA
+  <b>Desenvolvedor Flutter & Full Stack</b> · Mobile · APIs REST · Backend · IA
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter"/>
   <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart"/>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
 </p>
+
+---
+
+## ⭐ Projeto principal: GAMA | AI Workspace
+
+> **Um assistente inteligente. Múltiplos modelos. Um ambiente integrado de trabalho e criação.**
+
+Aplicação autoral de inteligência artificial, desenvolvida de ponta a ponta com **Flutter e FastAPI**. Vai além de um chat: reúne conversação, pesquisa, análise de documentos e código, geração de entregáveis e criação de mídia em uma única experiência.
+
+<p align="center">
+  <img src="https://github.com/othongustavo99/gama-view/raw/main/assets/screenshots/image7.jpeg" width="30%" alt="Tela inicial da Gama"/>
+  <img src="https://github.com/othongustavo99/gama-view/raw/main/assets/screenshots/image1.jpeg" width="30%" alt="Tema Cyberpunk"/>
+  <img src="https://github.com/othongustavo99/gama-view/raw/main/assets/screenshots/image6.jpeg" width="30%" alt="Oficina multimodal"/>
+</p>
+
+<p align="center">
+  <img src="https://github.com/othongustavo99/gama-view/raw/main/assets/gifs/demo.gif" width="45%" alt="Demonstração da Gama"/>
+</p>
+
+**Destaques**
+
+- 💬 Chat com respostas em **streaming**, histórico, edição de mensagens e cancelamento
+- 🧠 Integração com LLMs via **OpenRouter e Ollama**, com contexto e **memória estruturada**
+- 🛠️ **Oficina de programação**: ingestão de código, ZIP e GitHub, análise e geração de entregáveis
+- 📄 Leitura de PDF/DOCX, OCR e geração de arquivos
+- 🎨 Criação e edição de **imagens e vídeos** com acompanhamento de tarefas
+- 🎙️ Voz e acessibilidade: ditado, leitura de respostas e movimento reduzido
+- 🔐 Autenticação Google, controle de acesso, cotas e backup criptografado
+- 🚀 Infraestrutura com **Docker Compose, Railway e GitHub Actions**
+
+**Stack:** `Flutter` `Dart` `Provider` `Python` `FastAPI` `Pydantic` `Hive` `SQLite` `Docker` `Railway` `OpenRouter` `Ollama`
+
+📂 [Ver o projeto completo](https://github.com/othongustavo99/gama-view)
+
+> Em evolução contínua. O repositório de desenvolvimento é privado; o `gama-view` apresenta o produto e sua engenharia.
 
 ---
 
@@ -19,57 +55,39 @@ Apaixonado por criar aplicativos mobile intuitivos, bem estruturados e com boa e
 
 - 📱 Desenvolvimento mobile com **Flutter e Dart**
 - 🏗️ **Clean Architecture**, **BLoC**, **Repository Pattern** e separação de responsabilidades
-- 🌐 **APIs REST** com Dio, JSON, paginação, tratamento de erros e integração com APIs externas
-- 🔙 **Backend** próprio com **Node.js, Express e MySQL** para apps Flutter
+- 🌐 **APIs REST** com Dio, JSON, paginação e tratamento de erros
+- 🔙 Backend com **FastAPI (Python)** e **Node.js/Express**
 - 🗄️ Bancos relacionais, SQL, persistência local e remota
-- 📚 Em constante estudo: Dart, Flutter, arquitetura de software, APIs e backend
+- 📚 Em constante estudo: arquitetura de software, backend e IA aplicada
 
 ---
 
 ## 🛠️ Tecnologias
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,nodejs,express,mysql,postgres,git,github,androidstudio,cloudflare&perline=11" alt="Tecnologias"/>
+  <img src="https://skillicons.dev/icons?i=flutter,dart,python,fastapi,kotlin,nodejs,express,mysql,postgres,docker,git,github,androidstudio&perline=13" alt="Tecnologias"/>
 </p>
 
 | Área | Tecnologias |
 | --- | --- |
-| **Mobile** | Flutter, Dart, BLoC, Provider, Material Design 3 |
+| **Mobile / Desktop** | Flutter, Dart, BLoC, Provider, Material Design 3 |
 | **Arquitetura** | Clean Architecture, Repository Pattern |
-| **Backend** | Node.js, Express, APIs REST |
-| **Banco de dados** | MySQL, PostgreSQL, persistência local |
-| **Integrações** | TMDB, Open-Meteo, Android nativo (Kotlin) |
-| **Ferramentas** | Git, GitHub, Cloudflare Pages |
+| **Backend** | Python, FastAPI, Node.js, Express, APIs REST |
+| **IA** | OpenRouter, Ollama, integração de LLMs, sistemas multimodais |
+| **Banco de dados** | MySQL, PostgreSQL, SQLite, Hive |
+| **Infra & DevOps** | Docker, Railway, GitHub Actions, Cloudflare Pages |
 
 ---
 
-## 📌 Projetos em destaque
+## 📌 Outros projetos
 
-### 🎬 [HZ Filmes](https://github.com/othongustavo99/Hz-Filmes)
-App de catálogo de filmes com sistema de recomendações personalizado: detalhes completos, trailers, onde assistir (streaming/aluguel/compra), favoritos e histórico de atividade.
-`Flutter` `BLoC` `Clean Architecture` `Node.js` `MySQL` `TMDB`
-
-### 🌤️ [HzClima](https://github.com/othongustavo99/weather-app)
-App de clima em tempo real com busca de cidades por autocomplete e widget na tela inicial, integrando recursos nativos do Android.
-`Flutter` `Provider` `Open-Meteo` `Kotlin` `WorkManager`
-
-### 💬 [40Hz Connect](https://github.com/othongustavo99/wpp-auto)
-Backend de automação de atendimento via WhatsApp, com fila, estado de conversa, atendimento humano e suíte de testes automatizados.
-`Node.js` `PostgreSQL` `Railway`
-
-### 🌐 [Frequência 40](https://github.com/othongustavo99/frequencia40-site)
-Site institucional com páginas de serviços e deploy via GitHub + Cloudflare Pages.
-`Web` `Cloudflare Pages`
-
-### 🛒 [Store App](https://github.com/othongustavo99/store-app)
-Aplicativo de loja desenvolvido em Flutter.
-`Flutter` `Dart`
-
----
-
-## 🤖 Inteligência Artificial
-
-Também desenvolvo projetos e experimentos com **IA, geração de imagens e engenharia de prompts avançados**, como *Earth Prompt*, *Rose Generator* e *Image Restoration*.
+| Projeto | Descrição | Stack |
+| --- | --- | --- |
+| 🎬 [**HZ Filmes**](https://github.com/othongustavo99/Hz-Filmes) | Catálogo de filmes com recomendações personalizadas, trailers e "onde assistir" | `Flutter` `BLoC` `Node.js` `MySQL` `TMDB` |
+| 🌤️ [**HzClima**](https://github.com/othongustavo99/weather-app) | App de clima em tempo real com busca de cidades e widget na tela inicial | `Flutter` `Open-Meteo` `Kotlin` |
+| 💬 [**40Hz Connect**](https://github.com/othongustavo99/wpp-auto) | Backend de automação de atendimento via WhatsApp, com fila e atendimento humano | `Node.js` `PostgreSQL` |
+| 🌐 [**Frequência 40**](https://github.com/othongustavo99/frequencia40-site) | Site institucional com deploy via Cloudflare Pages | `Web` `Cloudflare` |
+| 🛒 [**Store App**](https://github.com/othongustavo99/store-app) | Aplicativo de loja em Flutter | `Flutter` `Dart` |
 
 ---
 
@@ -85,6 +103,9 @@ Também desenvolvo projetos e experimentos com **IA, geração de imagens e enge
 ## 📫 Contato
 
 <p align="center">
+  <a href="https://frequencia40.com.br">
+    <img src="https://img.shields.io/badge/Frequ%C3%AAncia40-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Frequência40"/>
+  </a>
   <a href="https://www.linkedin.com/in/SEU-LINKEDIN">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
@@ -93,4 +114,4 @@ Também desenvolvo projetos e experimentos com **IA, geração de imagens e enge
   </a>
 </p>
 
-<p align="center"><i>Construindo apps, uma feature de cada vez.</i> 🚀</p>
+<p align="center"><i>Programando o futuro, uma feature de cada vez.</i> 🚀</p>
