@@ -199,8 +199,8 @@ Projetos complementares que demonstram minha experiência em diferentes contexto
 | :--- | :--- | :--- |
 | [**HZ Filmes**](https://github.com/othongustavo99/Hz-Filmes) | Plataforma de catálogo de filmes, recomendações personalizadas, trailers e disponibilidade em serviços de streaming. | Flutter, BLoC, Node.js, MySQL, TMDB |
 | [**HzClima**](https://github.com/othongustavo99/weather-app) | Aplicação de previsão meteorológica em tempo real, busca de cidades e integração com widget nativo. | Flutter, Kotlin, Open-Meteo |
-| [**Frequência40**](https://github.com/othongustavo99/frequencia40-site) | Website institucional responsivo para apresentação de serviços e soluções tecnológicas. | Astro, TypeScript, Cloudflare |
-| [**Store App**](https://github.com/othongustavo99/store-app) | Aplicação mobile voltada ao segmento de comércio eletrônico. | Flutter, Dart |
+| [**Frequência40**](https://github.com/othongustavo99/frequencia40-site-view) | Website institucional responsivo para apresentação de serviços e soluções tecnológicas. | Astro, TypeScript, Cloudflare |
+| [**Store App**](https://github.com/othongustavo99/store-app-view) | Aplicação mobile voltada ao segmento de comércio eletrônico. | Flutter, Dart |
 
 <div align="center">
 
