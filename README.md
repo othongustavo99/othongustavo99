@@ -106,9 +106,28 @@ A solução integra processamento de mensagens, gerenciamento de sessões, persi
 
 <div align="center">
 
-<img src="https://github.com/othongustavo99/wpp-auto-view/raw/main/assets/screenshots/wpp_auto1.jpeg" width="31%" alt="40Hz Connect - Dashboard" />
-<img src="https://github.com/othongustavo99/wpp-auto-view/raw/main/assets/screenshots/wpp_auto2.jpeg" width="31%" alt="40Hz Connect - Fluxos de atendimento" />
-<img src="https://github.com/othongustavo99/wpp-auto-view/raw/main/assets/screenshots/wpp_auto3.jpeg" width="31%" alt="40Hz Connect - Gerenciamento de atendimento" />
+<div align="center">
+
+  <a href="https://github.com/othongustavo99/wpp-auto-view/raw/main/assets/screenshots/wpp_auto1.jpeg">
+    <img src="https://github.com/othongustavo99/wpp-auto-view/raw/main/assets/screenshots/wpp_auto1.jpeg" width="100%" alt="40Hz Connect - Dashboard" />
+  </a>
+  <sub><b>01.</b> Painel administrativo</sub>
+
+  <br><br>
+
+  <a href="https://github.com/othongustavo99/wpp-auto-view/raw/main/assets/screenshots/wpp_auto2.jpeg">
+    <img src="https://github.com/othongustavo99/wpp-auto-view/raw/main/assets/screenshots/wpp_auto2.jpeg" width="100%" alt="40Hz Connect - Fluxos de atendimento" />
+  </a>
+  <sub><b>02.</b> Gerenciamento dos fluxos de atendimento</sub>
+
+  <br><br>
+
+  <a href="https://github.com/othongustavo99/wpp-auto-view/raw/main/assets/screenshots/wpp_auto3.jpeg">
+    <img src="https://github.com/othongustavo99/wpp-auto-view/raw/main/assets/screenshots/wpp_auto3.jpeg" width="100%" alt="40Hz Connect - Gerenciamento de atendimento" />
+  </a>
+  <sub><b>03.</b> Controle e gerenciamento de atendimento</sub>
+
+</div>
 
 </div>
 
